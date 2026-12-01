@@ -1,0 +1,188 @@
+
+<html>
+<head>
+<title>My Daily Time Table</title>
+</head>
+
+<body bgcolor="#FFF0F5">
+
+<center>
+
+<h1>
+<font color="#8A2BE2">
+MY DAILY TIME TABLE
+</font>
+</h1>
+<h3>
+ <font color="#C71585">
+Student Weekly Study Schedule
+</font>
+</h3>
+
+<table border="5"
+bordercolor="#8A2BE2"
+bgcolor="#FFFFFF"
+cellpadding="15"
+cellspacing="5"
+width="90%">
+
+<!-- TABLE HEADER -->
+<thead>
+
+<tr bgcolor="#8A2BE2">
+<th colspan="6">
+<font color="white" size="5">
+ WEEKLY TIME TABLE
+</font>
+</th>
+</tr>
+
+<tr bgcolor="#DDA0DD">
+    <th>TIME</th>
+    <th>MONDAY</th>
+    <th>TUESDAY</th>
+    <th>WEDNESDAY</th>
+    <th>THURSDAY</th>
+    <th>FRIDAY</th>
+</tr>
+
+</thead>
+
+<!-- TABLE BODY -->
+<tbody>
+
+<tr bgcolor="#FFF0F5">
+    <th>6:00 - 7:00</th>
+    <td colspan="5" align="center">
+        Morning Exercise & Yoga
+    </td>
+</tr>
+
+<tr bgcolor="#FFE4E1">
+    <th>7:00 - 8:00</th>
+    <td colspan="5" align="center">
+        <b>BREAKFAST BREAK</b>
+    </td>
+</tr>
+
+<tr bgcolor="#E6E6FA">
+    <th>9:00 - 10:00</th>
+    <td>Python</td>
+    <td>SQL</td>
+    <td>HTML</td>
+    <td>Statistics</td>
+    <td>Power BI</td>
+</tr>
+
+<tr bgcolor="#FFFACD">
+    <th>10:00 - 10:30</th>
+    <td colspan="5" align="center">
+        <b>MORNING BREAK</b>
+    </td>
+</tr>
+
+<tr bgcolor="#F0FFF0">
+    <th>10:30 - 12:00</th>
+    <td>Data Analytics</td>
+    <td>Python</td>
+    <td>SQL</td>
+    <td>HTML</td>
+    <td>Revision</td>
+</tr>
+
+<tr bgcolor="#FFDAB9">
+    <th>12:00 - 1:00</th>
+    <td colspan="5" align="center">
+        <b>LUNCH BREAK</b>
+    </td>
+</tr>
+
+<tr bgcolor="#E0FFFF">
+    <th>1:00 - 2:00</th>
+    <td>Mathematics</td>
+    <td>English</td>
+    <td>Statistics</td>
+    <td>Python</td>
+    <td>Practice</td>
+</tr>
+
+<tr bgcolor="#FFF0F5">
+    <th>2:00 - 3:00</th>
+    <td>Project</td>
+    <td>SQL</td>
+    <td>Power BI</td>
+    <td>Project</td>
+    <td>Testing</td>
+</tr>
+
+<tr bgcolor="#FFE4E1">
+    <th>3:00 - 3:30</th>
+    <td colspan="5" align="center">
+        <b>EVENING BREAK</b>
+    </td>
+</tr>
+
+<tr bgcolor="#E6E6FA">
+    <th>3:30 - 4:30</th>
+    <td>Revision</td>
+    <td>Practice</td>
+    <td>Assignment</td>
+    <td>Revision</td>
+    <td>Weekly Test</td>
+</tr>
+
+<tr bgcolor="#FFD1DC">
+    <th>5:00 - 6:00</th>
+    <td rowspan="2" align="center">
+        <b>TNPSC<br>Preparation</b>
+    </td>
+    <td>General Tamil</td>
+    <td>General Studies</td>
+    <td>Mathematics</td>
+    <td>General Tamil</td>
+</tr>
+
+<tr bgcolor="#E6E6FA">
+    <th>6:00 - 7:00</th>
+    <td>Revision</td>
+    <td>Current Affairs</td>
+    <td>General Studies</td>
+    <td>Mock Test</td>
+</tr>
+
+<tr bgcolor="#FFFACD">
+    <th>7:00 - 8:00</th>
+    <td colspan="5" align="center">
+        <b>DINNER BREAK</b>
+    </td>
+</tr>
+
+</tbody>
+
+<!-- TABLE FOOTER -->
+<tfoot>
+
+<tr bgcolor="#8A2BE2">
+    <td colspan="6" align="center">
+        <font color="white" size="4">
+            <b>SUCCESS BEGINS WITH A GOOD ROUTINE!</b>
+        </font>
+    </td>
+</tr>
+
+</tfoot>
+
+</table>
+
+<br>
+
+<h3>
+    <font color="#C71585">
+        PLAN YOUR DAY • ACHIEVE YOUR GOALS
+    </font>
+</h3>
+
+</center>
+
+</body>
+</html>
